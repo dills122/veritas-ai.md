@@ -1,6 +1,6 @@
 # Veritas
 
-[![Verify](https://github.com/dills122/veritas/actions/workflows/ci.yml/badge.svg)](https://github.com/dills122/veritas/actions/workflows/ci.yml) [![Dependency audit](https://github.com/dills122/veritas/actions/workflows/security.yml/badge.svg)](https://github.com/dills122/veritas/actions/workflows/security.yml)
+[![Verify](https://github.com/dills122/veritas-ai.md/actions/workflows/ci.yml/badge.svg)](https://github.com/dills122/veritas-ai.md/actions/workflows/ci.yml) [![Dependency audit](https://github.com/dills122/veritas-ai.md/actions/workflows/security.yml/badge.svg)](https://github.com/dills122/veritas-ai.md/actions/workflows/security.yml)
 
 Veritas compiles a reviewed library of steering and complete skills into repository guidance for Codex, Claude Code and Kiro. It pins upstream inputs, makes compatibility loss explicit, protects unmanaged or edited files, and supports reviewable plans and CI drift checks.
 
